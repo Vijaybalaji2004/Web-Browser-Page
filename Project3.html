@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | CoderGirl</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #000;
+            color: white;
+        }
+
+        header {
+            width: 100%;
+            padding: 20px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 30px;
+            font-weight: bold;
+        }
+        .logo span {
+            color: #ff004f;
+        }
+
+        nav a {
+            text-decoration: none;
+            margin: 0 18px;
+            color: white;
+            font-size: 16px;
+            transition: .3s;
+        }
+        nav a:hover {
+            color: #ff004f;
+        }
+
+        .buttons button {
+            background: transparent;
+            border: 1px solid white;
+            padding: 8px 15px;
+            color: white;
+            cursor: pointer;
+            margin-left: 10px;
+            transition: .3s;
+        }
+
+        .buttons .register {
+            background: #ff004f;
+            border: none;
+        }
+
+        .buttons button:hover {
+            transform: scale(1.05);
+        }
+
+        .hero {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 80px;
+        }
+
+        .text h1 {
+            font-size: 50px;
+            line-height: 1.3;
+        }
+
+        .text span {
+            color: #ff004f;
+        }
+
+        .text p {
+            width: 400px;
+            margin: 20px 0;
+            line-height: 1.5;
+        }
+
+        .hire {
+            background: #ff004f;
+            padding: 12px 25px;
+            border: none;
+            cursor: pointer;
+            font-size: 18px;
+            transition: .3s;
+        }
+
+        .hire:hover {
+            background: white;
+            color: black;
+        }
+
+        .profile-img img {
+            width: 350px;
+            border-radius: 10px;
+            filter: brightness(60%);
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="logo">Portfo<span>lio.</span></div>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </nav>
+
+        <div class="buttons">
+            <button>Log In</button>
+            <button class="register">Register</button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="text">
+            <h1>Hello,<br> It's Me <span>CoderGirl</span></h1>
+            <p>I'm a Web Developer & Designer. I Will Make Your Projects Beautiful and Attractive.
+                You Can Find Me On GitHub.</p>
+            <button class="hire">Hire Me</button>
+        </div>
+
+        <div class="profile-img">
+            <img src="https://via.placeholder.com/350" alt="Profile Image">
+        </div>
+    </section>
+</body>
+</html>
